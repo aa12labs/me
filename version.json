@@ -1,15 +1,7 @@
 {
-  "version": "1.2.9",
-  "timestamp": 1798471495143,
+  "version": "1.2.10",
+  "timestamp": 1798473727880,
   "tweetCount": 4862,
-  "buildDate": "2026-12-28T15:24:55.635Z",
-  "notes": [
-    "Bu sürümde yapılan iyileştirmeler:",
-    "Arama özelliklerinde",
-    "- \"Bilinç\" şeklinde aramalar da tam kelime eşleşme, büyük/küçük harf desteği",
-    "- Araştırma sonuç ekranında sonuç ifadelerinin renklendirme hatası giderildi",
-    "Seslendirme özelliklerinde",
-    "- Hatalı telaffuz edilen kelimelerde iyileştirmeler",
-    "- Seslendirme kontrollerinde iyileştirmeler"
-  ]
+  "buildDate": "2026-12-28T16:02:08.338Z",
+  "notes": []
 }
